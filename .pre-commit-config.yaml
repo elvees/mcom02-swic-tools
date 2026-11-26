@@ -27,7 +27,7 @@ repos:
     rev: v6.2.4
     hooks:
       - id: rstcheck
-  - repo: https://review.elvees.com/pre-commit-hooks
+  - repo: ssh://gerrit.elvees.com:29418/tools/pre-commit-hooks
     rev: 8aa0aa8d7af99497bae139d59bfdc05df4eebca3
     hooks:
       - id: check-copyright
